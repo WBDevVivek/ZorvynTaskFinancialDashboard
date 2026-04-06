@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/* LIGHT MODE VARIABLES */
+@theme {
+  --color-bg: #ffffff;
+  --color-text: #0f172a;
+  /* slate-900 */
+  --color-card: #f8fafc;
+  /* slate-50 */
+  --color-border: #e5e7eb;
+  /* gray-200 */
+
+  --color-primary: #2563eb;
+  /* blue-600 */
+  --color-success: #16a34a;
+  /* green-600 */
+  --color-danger: #dc2626;
+  /* red-600 */
+  --color-warning: #f59e0b;
+  /* amber-500 */
+  --color-sortIcon: #172554;
+  /* blue-950 */
+  --color-editInputBorder: #D1D5DB;
+  /* gray-300 */
+
+  --color-editInputBg: #EFF6FF;
+  /* blue-50 */
+  --color-inputPlaceHolder: #6B7280;
+  /* gray-500 */
+  --color-button-bg: #0f172a;
+  --color-button-text: #e5e7eb;
+}
+
+/* DARK MODE OVERRIDE */
+.dark {
+  --color-bg: #0f172a;
+  /* slate-900 */
+  --color-text: #e5e7eb;
+  /* gray-200 */
+  --color-card: #1e293b;
+  /* slate-800 */
+  --color-border: #334155;
+  /* slate-700 */
+  --color-primary: #60a5fa;
+  /* blue-400 */
+  --color-success: #4ade80;
+  /* green-400 */
+  --color-danger: #f87171;
+  /* red-400 */
+  --color-warning: #fbbf24;
+  /* amber-400 */
+  --color-sortIcon: #60A5FA;
+  /* blue-400 */
+  --color-editInputBorder: #374151;
+  /* gray-700 */
+
+  --color-editInputBg: #1E293B;
+  /* slate-800 */
+  --color-inputPlaceHolder: #9CA3AF;
+  /* gray-400 */
+  --color-button-bg: #e5e7eb;
+  --color-button-text: #0f172a;
+}
+
+
+* {
+
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  transition: all 0.5s;
+}
+
+@layer components {
+
+  .tableInputBoxClass {
+    @apply border p-1 rounded inset-shadow-sm inset-shadow-indigo-500/50;
+  }
+
+  .tableIconDivClass {
+    @apply flex justify-center items-center gap-5 h-[35px];
+  }
+
+  .tableHeadTextClass {
+    @apply flex justify-items-start items-center gap-2;
+  }
+
+  .iconCircleClass {
+    @apply w-[50px] h-[50px] rounded-full flex justify-center items-center border-t-[1px] scale-90 hover:scale-100;
+  }
+
+  .balanceIncomeExpenseClass {
+    @apply flex flex-col sm:flex-row md:flex-col lg:flex-row justify-between sm:justify-center items-center sm:items-center gap-2 md:gap-4 lg:gap-8 p-1 md:p-2 lg:p-3;
+  }
+
+  .spanBalanceIncomeExpenseClass {
+    @apply font-bold text-lg md:text-lg lg:text-lg flex justify-between items-center gap-1 sm:gap-3 opacity-75;
+  }
+
+  .cordCompPadding {
+    @apply py-3 px-2 lg:px-3 xl:px-5;
+  }
+}
